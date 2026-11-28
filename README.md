@@ -10,7 +10,7 @@ assignments. The goal of this project is a simple planner that places the most u
 
 ## How It Works
 
-![System diagram](System_Diagram.png)
+![System diagram](testing_new_name.png)
 
 Everything is in one file, `planner.py`. The Tkinter window handles the form,
 the list and the buttons, and it calls separate functions for the rules:
