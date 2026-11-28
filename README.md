@@ -10,7 +10,7 @@ assignments. The goal of this project is a simple planner that places the most u
 
 ## How It Works
 
-[System diagram](placeholder)
+![System diagram](system_diagram.png)
 
 Everything is in one file, `planner.py`. The Tkinter window handles the form,
 the list and the buttons, and it calls separate functions for the rules:
@@ -73,7 +73,7 @@ the list and the buttons, and it calls separate functions for the rules:
 
 ### Example: the app running
 
-[Homework Planner running](placeholder)
+![Homework Planner running](running_example.png)
 
 ### Example input and output
 
