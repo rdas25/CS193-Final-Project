@@ -45,31 +45,67 @@ the list and the buttons, and it calls separate functions for the rules:
 
 ## Setup
 
-1. **Install Python 3.9 or newer:**
+This app requires Python 3.9 or newer with Tkinter support.
+No packages need to be installed with pip.
 
-   ```bash
-   python3 --version
-   python3 -m tkinter
-   ```
+### 1. Check Python and Tkinter
 
-   The second command should open a small test window. On Linux, if it fails,
-   install Tkinter: `sudo apt install python3-tk` or `sudo dnf install python3-tkinter`.
+On macOS or Linux:
 
-2. **Clone the repo and open the folder:**
+```bash
+python3 --version
+python3 -m tkinter
+```
 
-   ```bash
-   git clone https://github.com/rdas25/CS193-Project.git
-   cd CS193-Project
-   ```
+On Windows:
 
-3. **Run the app:**
+```powershell
+py --version
+py -m tkinter
+```
 
-   ```bash
-   python3 planner.py
-   ```
+The Tkinter command should open a small test window. Close it before continuing.
 
-   On Windows, use `py planner.py`. The window opens with an empty list the
-   first time.
+If you get an error mentioning `_tkinter`, your selected Python installation
+does not have working Tkinter support:
+
+- **macOS or Windows:** Install Python from [python.org](https://www.python.org/downloads/), including Tcl/Tk support, then reopen your terminal and repeat the check.
+- **Ubuntu/Debian:** Install Tkinter using `sudo apt install python3-tk`.
+- **Fedora:** Install Tkinter using `sudo dnf install python3-tkinter`.
+- **Conda:** If you already use Conda, activate your environment and try
+  `python -m tkinter`. If it works, use `python planner.py` to launch the app.
+
+Use the same Python command for both the Tkinter check and running the app.
+
+### 2. Clone the repository
+
+```bash
+git clone https://github.com/rdas25/CS193-Final-Project.git
+cd CS193-Final-Project
+```
+
+### 3. Run the planner
+
+On macOS or Linux:
+
+```bash
+python3 planner.py
+```
+
+On Windows:
+
+```powershell
+py planner.py
+```
+
+If you verified Tkinter using Conda's `python`, run:
+
+```bash
+python planner.py
+```
+
+The planner opens with an empty list on first use. It creates
+`assignments.json` automatically when you add an assignment.
 
 ### Example: the app running
 
