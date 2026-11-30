@@ -152,4 +152,4 @@ The planner opens with an empty list on first use. It creates
 
 ## Demo
 
-[Video walkthrough](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+[Video walkthrough](https://youtu.be/vMbN9PevFAE?si=IHWM3nonrktT3TDD)
