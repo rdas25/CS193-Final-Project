@@ -58,8 +58,8 @@ the list and the buttons, and it calls separate functions for the rules:
 2. **Clone the repo and open the folder:**
 
    ```bash
-   git clone https://github.com/rdas25/CS193-Final-Project.git
-   cd CS193-Final-Project
+   git clone https://github.com/rdas25/CS193-Project.git
+   cd CS193-Project
    ```
 
 3. **Run the app:**
